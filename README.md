@@ -2,6 +2,10 @@
 
 Aplicacion React para organizar tareas importantes del cuidado de una mascota.
 
+## Deploy
+
+https://creative-swan-908c1a.netlify.app/
+
 ## Descripcion
 
 Pet Care Planner es una herramienta personal para guardar recordatorios de citas veterinarias, medicina, comida, grooming y otras tareas de cuidado. La aplicacion permite crear un perfil de mascota, agregar tareas, marcarlas como completadas, filtrarlas por categoria y conservar la informacion en LocalStorage.
